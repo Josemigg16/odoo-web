@@ -1,0 +1,8 @@
+*.py[cod]
+*.class
+__pycache__/
+.env
+.vscode/
+.idea/
+*.swp
+.DS_Store
